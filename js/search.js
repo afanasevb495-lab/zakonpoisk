@@ -19,7 +19,7 @@ function search(articles, query) {
   const { code, text } = parseQuery(query);
   if (!code && !text) return [];
   const list = articles.filter(a => !code || a.code === code);
-  if (/^\d+(\.\d+)?$/.test(text)) return list.filter(a => a.num.includes(text));
+  if (/^\d+(\.\d+)?$/.test(text)) return list.filter(a => a.num === text);
   return list.filter(a => normalize(a.title + ' ' + a.text).includes(text));
 }
 
