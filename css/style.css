@@ -1,0 +1,15 @@
+:root{--bg:#f4f6fa;--card:#fff;--text:#1c2433;--accent:#1f4fa3}
+@media(prefers-color-scheme:dark){:root{--bg:#12161f;--card:#1c2230;--text:#e6e9f0;--accent:#7fa8ee}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:860px;padding:16px;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.logo{font-size:1.5rem;font-weight:700;color:var(--accent);text-decoration:none}
+form{display:flex;flex:1;min-width:260px;gap:8px}
+input{flex:1;min-width:0;padding:10px;border:1px solid #8893a8;border-radius:8px;font-size:1rem}
+button{padding:8px 14px;border:1px solid var(--accent);border-radius:8px;background:var(--card);color:var(--accent);cursor:pointer}
+button.active{background:var(--accent);color:var(--card)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.card{display:block;background:var(--card);border-radius:12px;padding:16px;margin-bottom:12px;color:inherit;text-decoration:none}
+a{color:var(--accent)}
+.liability{border-left:4px solid var(--accent);padding-left:12px}
+footer{font-size:.85rem;opacity:.7;margin-top:24px}
